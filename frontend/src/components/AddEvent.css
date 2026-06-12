@@ -1,0 +1,7 @@
+@import "./CreateBatch.css";
+
+.field-note {
+  color: var(--error);
+  font-size: 12px;
+  font-weight: 400;
+}
